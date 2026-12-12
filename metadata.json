@@ -1,0 +1,6 @@
+{
+  "name": "Crisper",
+  "description": "Smart fridge culinary assistant that identifies ingredients from a photo, filters matching recipes by diet, and guides you through a large-text cooking mode.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
